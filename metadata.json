@@ -1,0 +1,7 @@
+{
+  "name": "AI Student Learning Gap Detection System",
+  "description": "An AI-powered diagnostic and recommendation platform that analyzes topic-level performance, computes multi-factor learning gap scores, predicts mastery levels with machine learning, and generates personalized remediation paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
